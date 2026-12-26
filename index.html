@@ -7,7 +7,7 @@
   <title>Privacy Policy — PagePilot AI &amp; QuickShare</title>
   <link rel="icon" type="image/svg+xml" href="pagepilot-logo.svg" />
   <meta name="description"
-    content="Privacy Policy for PagePilot AI and QuickShare by Abhishek Yadav — how the extension handles webpage analysis, your Gemini API key, local browser tools, and temporary file sharing between your devices." />
+    content="Privacy Policy for PagePilot AI and QuickShare by Abhishek Yadav — how the extension handles webpage and file analysis, your AI provider API keys, local browser tools, and temporary file sharing between your devices." />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f5ef" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050505" />
@@ -1023,8 +1023,8 @@
             Your privacy,<br /><span class="text-accent">made clear.</span>
           </h1>
           <p class="mt-6 text-[1.05rem] lg:text-[1.24rem] leading-relaxed text-muted max-w-[34rem] font-normal">
-            This policy explains how PagePilot AI analyzes webpages, uses your Gemini API key, and keeps
-            local browser tools on your device — plus how QuickShare temporarily sends files, text, and
+            This policy explains how PagePilot AI analyzes webpages and files, uses your chosen AI provider,
+            and keeps local browser tools on your device — plus how QuickShare temporarily sends files, text, and
             code between your own devices.
           </p>
           <div class="flex flex-wrap gap-3 mt-7">
@@ -1268,6 +1268,7 @@
       </div>
     </section>
 
+
     <!-- COMMITMENTS -->
     <section class="py-10 sm:py-14 lg:py-[70px]">
       <div class="w-full max-w-site mx-auto px-5 sm:px-8 lg:px-11">
@@ -1326,9 +1327,8 @@
               </svg>
             </span>
             <h3 class="m-0 mb-2 text-[1.02rem] font-bold tracking-tight mt-[6px]">Your key stays local</h3>
-            <p class="m-0 text-[.88rem] leading-relaxed text-muted">Your Gemini API key lives in your
-              browser's local
-              storage — never on any server we run.</p>
+            <p class="m-0 text-[.88rem] leading-relaxed text-muted">Your Gemini or Groq API key lives in
+              your browser's local storage — never on any server we run.</p>
           </div>
           <div
             class="bg-sky border border-sky-line rounded-xl2 p-6 flex flex-col transition-all duration-300 hover:-translate-y-1 hover:shadow-card-sm">
@@ -1608,7 +1608,7 @@
               <li><a href="#gemini-api"
                   class="toc-link flex items-center gap-2.5 no-underline text-muted text-[.9rem] font-medium px-3 py-2 rounded-[11px] transition-colors hover:text-ink hover:bg-line/5"><span
                     class="n text-[.72rem] font-bold text-faint w-[18px] flex-shrink-0 transition-colors">05</span>
-                  Google Gemini API</a></li>
+                  AI Providers: Gemini and Groq</a></li>
               <li><a href="#local-tools"
                   class="toc-link flex items-center gap-2.5 no-underline text-muted text-[.9rem] font-medium px-3 py-2 rounded-[11px] transition-colors hover:text-ink hover:bg-line/5"><span
                     class="n text-[.72rem] font-bold text-faint w-[18px] flex-shrink-0 transition-colors">06</span>
@@ -1654,9 +1654,9 @@
           <p class="text-[1.12rem] leading-relaxed text-muted max-w-[44rem] mb-8">
             The short version: the PagePilot AI Chrome Extension has no backend server, doesn't ask for
             personal
-            details like your name or email, and only sends webpage content to Google's Gemini API when you
-            actively
-            use an AI feature — using an API key that stays on your device. QuickShare needs no account
+            details like your name or email, and only sends webpage content or files you choose to submit
+            to your selected AI provider when you actively use an AI feature — using an API key stored on
+            your device. QuickShare needs no account
             either: anything
             you share is protected by a hashed PIN and permanently deleted after 5 minutes. The details
             below explain
@@ -1723,13 +1723,15 @@
             </div>
             <div
               class="text-muted [&_p]:m-0 [&_p]:mb-3.5 [&_p:last-child]:mb-0 [&_p]:text-base [&_p]:leading-[1.72] [&_strong]:text-ink-soft [&_strong]:font-semibold">
-              <p>PagePilot AI is a Chrome extension that helps you understand and interact with webpages
-                using
-                AI-powered analysis and local browser tools. Alongside it, QuickShare is a separate web
+              <p>PagePilot AI is a Chrome side-panel extension that helps you understand and interact with
+                webpages and files using AI-powered analysis, plus local browser tools. Alongside it,
+                QuickShare is a separate web
                 tool for
                 sending files between your own devices. Together they fall into three categories:</p>
-              <p><strong class="text-ink-soft font-semibold">AI-powered features (require your Gemini API
-                  key):</strong>
+              <p>No account or sign-up is required, and the Extension is free to use. AI provider limits
+                or charges may apply when you use your own API key.</p>
+              <p><strong class="text-ink-soft font-semibold">AI-powered features (require an API key for
+                  your selected provider):</strong>
               </p>
               <ul class="list-none m-0 mb-4 mt-1.5 p-0">
                 <li
@@ -1753,6 +1755,16 @@
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
                   Explain webpage code</li>
+                <li
+                  class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
+                  Extract structured data, explain forms, and translate or chat in multiple languages</li>
+                <li
+                  class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
+                  Ask questions about files you select, including images, PDF, Word, Excel, PowerPoint,
+                  CSV, TXT, and JSON files</li>
+                <li
+                  class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
+                  Download AI responses as Excel, Word, PDF, or PowerPoint files</li>
               </ul>
               <p><strong class="text-ink-soft font-semibold">Local browser tools (no AI, no internet
                   request
@@ -1767,14 +1779,103 @@
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
                   Remove Ads / Clean Page</li>
+                <li
+                  class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
+                  Block websites by URL and hide selected page elements</li>
+                <li
+                  class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
+                  Edit images with drawing, text, shapes, color selection, erase, undo, and redo tools</li>
               </ul>
+              <p>AI features can use Auto, Gemini, or Groq, depending on the provider and API key you
+                choose. Local browser tools do not make Gemini or Groq requests. Your selected provider
+                receives the content needed for the AI feature you invoke.</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 my-5 text-[.9rem] leading-relaxed">
+                <div class="bg-mint border border-mint-line rounded-xl2 p-5">
+                  <strong class="flex items-center gap-3 text-ink mb-2">
+                    <span class="w-9 h-9 rounded-xl bg-surface/70 border border-line/10 grid place-items-center text-accent-deep">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m14.5 5.5 4 4M4 20l4.2-.8L19 8.4a2.1 2.1 0 0 0-3-3L5.2 16.2 4 20Z" />
+                        <path d="M13 7l4 4" />
+                      </svg>
+                    </span>
+                    Built-in Image Editor
+                  </strong>
+                  Draw, add text, use 8 shapes, pick colors, erase, undo, redo and save.
+                </div>
+                <div class="bg-lav border border-lav-line rounded-xl2 p-5">
+                  <strong class="flex items-center gap-3 text-ink mb-2">
+                    <span class="w-9 h-9 rounded-xl bg-surface/70 border border-line/10 grid place-items-center text-accent-deep">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 3.8h8l4 4V20H6z" />
+                        <path d="M14 3.8V8h4M9 12h6M9 15.5h6" />
+                      </svg>
+                    </span>
+                    File Support
+                  </strong>
+                  Ask about images, PDF, Word, Excel, PowerPoint, CSV, TXT and JSON files.
+                </div>
+                <div class="bg-peach border border-peach-line rounded-xl2 p-5">
+                  <strong class="flex items-center gap-3 text-ink mb-2">
+                    <span class="w-9 h-9 rounded-xl bg-surface/70 border border-line/10 grid place-items-center text-accent-deep">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3.5v11M8 10.5l4 4 4-4M5 16v4h14v-4" />
+                      </svg>
+                    </span>
+                    Create Files from Answers
+                  </strong>
+                  Download answers as Excel, Word, PDF or PowerPoint.
+                </div>
+                <div class="bg-sky border border-sky-line rounded-xl2 p-5">
+                  <strong class="flex items-center gap-3 text-ink mb-2">
+                    <span class="w-9 h-9 rounded-xl bg-surface/70 border border-line/10 grid place-items-center text-accent-deep">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v9a2.5 2.5 0 0 1-2.5 2.5h-5l-4.5 4v-4h-1A2.5 2.5 0 0 1 4 14.5z" />
+                        <path d="M8 8h8M8 11.5h5" />
+                      </svg>
+                    </span>
+                    Better Chat History
+                  </strong>
+                  Large images and PDFs stay with your saved chats.
+                </div>
+                <div class="bg-lilac border border-lilac-line rounded-xl2 p-5">
+                  <strong class="flex items-center gap-3 text-ink mb-2">
+                    <span class="w-9 h-9 rounded-xl bg-surface/70 border border-line/10 grid place-items-center text-accent-deep">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="8" r="3.2" />
+                        <path d="M5.5 20a6.5 6.5 0 0 1 13 0M18 4.5l.8 1.7 1.7.8-1.7.8-1.7.8-.8-1.7-1.7-.8 1.7-.8z" />
+                      </svg>
+                    </span>
+                    Easier Setup
+                  </strong>
+                  Add your API key and go straight to the home screen.
+                </div>
+                <div class="bg-mint border border-mint-line rounded-xl2 p-5">
+                  <strong class="flex items-center gap-3 text-ink mb-2">
+                    <span class="w-9 h-9 rounded-xl bg-surface/70 border border-line/10 grid place-items-center text-accent-deep">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="7.5" />
+                        <path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4" />
+                      </svg>
+                    </span>
+                    Cleaner Editing
+                  </strong>
+                  A crosshair cursor shows where your shape will start.
+                </div>
+              </div>
               <p><strong class="text-ink-soft font-semibold">QuickShare (separate web tool, no AI, no
                   account):</strong>
               </p>
               <ul class="list-none m-0 mb-4 mt-1.5 p-0">
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
-                  Send a file (1 byte to 25 MB), text or code from one device to another
+                  Send files such as images, PDFs, videos, and ZIP files, as well as text or code, from
+                  one device to another (1 byte to 25 MB per file)
                 </li>
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
@@ -1813,25 +1914,29 @@
               <ul class="list-none m-0 mb-4 mt-1.5 p-0">
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
-                  <strong class="text-ink-soft font-semibold">Webpage content.</strong> When you use
-                  an AI-powered
-                  feature, relevant content from the currently open webpage (such as visible text,
-                  links, form
-                  fields, or code) may be processed in order to generate a response.
+                  <strong class="text-ink-soft font-semibold">Webpage and selected file content.</strong>
+                  When you use an AI-powered feature, relevant content from the currently open webpage
+                  (such as visible text, links, form fields, or code) or files you select may be processed
+                  to generate a response. Supported file types include images, PDF, Word, Excel,
+                  PowerPoint, CSV, TXT, and JSON.
                 </li>
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
-                  <strong class="text-ink-soft font-semibold">Gemini API key.</strong> You provide
-                  your own Google
-                  Gemini API key. This key is stored locally on your device/browser and is used to
-                  authenticate
-                  requests to the Gemini API.
+                  <strong class="text-ink-soft font-semibold">AI provider API keys.</strong> You provide
+                  your own Gemini or Groq API key. Keys are stored locally on your device/browser and
+                  are used to authenticate requests to the provider you choose.
+                </li>
+                <li
+                  class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
+                  <strong class="text-ink-soft font-semibold">Saved chats and edited images.</strong>
+                  Chat history and its attached images or PDFs, along with images you edit, may be kept
+                  in the Extension's local storage so they remain available in your browser.
                 </li>
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
                   <strong class="text-ink-soft font-semibold">Locally processed page data.</strong>
-                  Local tools
-                  (Download Images, Inspect Element, Remove Ads / Clean Page) read and process webpage
+                  Local tools (including Download Images, Inspect Element, Clean Page, website and
+                  element blocking, and the image editor) read or process webpage and image
                   information
                   directly in your browser, without sending it anywhere.
                 </li>
@@ -1879,13 +1984,14 @@
               <ul class="list-none m-0 mb-4 mt-1.5 p-0">
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
-                  Generate AI-powered responses (summaries, answers, explanations, takeaways, etc.)
-                  for the webpage
-                  you are viewing.
+                  Generate AI-powered responses about webpages or files you choose, including summaries,
+                  answers, explanations, takeaways, translations, and structured data; create downloadable
+                  documents from responses.
                 </li>
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
-                  Authenticate your requests to the Google Gemini API using your stored API key.
+                  Authenticate requests to your selected Gemini or Groq service using the corresponding
+                  API key you stored.
                 </li>
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
@@ -1923,35 +2029,31 @@
                 <span class="block text-[.74rem] font-extrabold tracking-[.16em] uppercase text-accent mb-1">05</span>
                 <h2
                   class="m-0 text-[1.35rem] sm:text-[1.6rem] lg:text-[1.75rem] tracking-[-.025em] font-extrabold leading-[1.12]">
-                  Google Gemini API</h2>
+                  AI Providers: Gemini and Groq</h2>
               </span>
             </div>
             <div
               class="text-muted [&_p]:m-0 [&_p]:mb-3.5 [&_p:last-child]:mb-0 [&_p]:text-base [&_p]:leading-[1.72] [&_strong]:text-ink-soft [&_strong]:font-semibold [&_a]:text-accent-deep [&_a]:font-medium [&_a]:underline [&_a]:underline-offset-4 [&_a]:decoration-accent/40 hover:[&_a]:decoration-accent-deep">
-              <p>PagePilot AI's AI-powered features are built on the <strong>Google Gemini API</strong>.
-                When you use
-                an AI feature, the relevant webpage content and your request are sent directly from your
-                browser to
-                Google's Gemini API, using the API key you provided, in order to generate a response.
-              </p>
-              <p>Your Gemini API key is used to make these requests but is <strong>not sent to or stored
-                  on any
-                  server operated by the developer of PagePilot AI</strong>. It is used only to
-                communicate directly
-                with Google's Gemini API on your behalf.</p>
-              <p>Because Gemini is a third-party AI service provided by Google, any webpage content
-                submitted through
-                an AI feature is subject to Google's own data handling and privacy practices. We
-                encourage you to
-                review Google's privacy documentation for details on how Google processes API requests:
+              <p>PagePilot AI supports <strong>Google Gemini</strong> and <strong>Groq</strong> for
+                AI-powered features. Auto mode selects an available provider; you can also choose Gemini
+                or Groq directly. When you use an AI feature, the relevant webpage content, selected file
+                content, and your request are sent directly from your browser to the provider handling
+                that request, using the API key you supplied.</p>
+              <p>Your API keys are stored locally and are <strong>not sent to or stored on any server
+                  operated by the developer of PagePilot AI</strong>. They are used by your browser to
+                communicate with the selected provider on your behalf.</p>
+              <p>Gemini and Groq are third-party AI services. Content submitted through an AI feature is
+                subject to the selected provider's own data handling and privacy practices. Review the
+                relevant provider documentation:
                 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google
                   Privacy Policy</a> · <a href="https://ai.google.dev/gemini-api/terms" target="_blank"
                   rel="noopener noreferrer">Gemini API Additional Terms of
-                  Service</a>.
+                  Service</a> · <a href="https://groq.com/privacy-policy/" target="_blank"
+                  rel="noopener noreferrer">Groq Privacy Policy</a>.
               </p>
-              <p>In short: your API key is used to talk to Gemini, not to our servers — because the
-                Extension does not
-                operate a backend server.</p>
+              <p>In short: your API key is used to talk to the selected provider, not to our servers —
+                because the Extension does not operate a backend server. Provider limits or charges may
+                apply to your API key.</p>
             </div>
           </section>
 
@@ -1977,9 +2079,8 @@
             </div>
             <div
               class="text-muted [&_p]:m-0 [&_p]:mb-3.5 [&_p:last-child]:mb-0 [&_p]:text-base [&_p]:leading-[1.72] [&_strong]:text-ink-soft [&_strong]:font-semibold">
-              <p>The following features operate entirely within your browser and do <strong>not</strong>
-                send any
-                data to the Gemini API or to any external server:</p>
+              <p>The following features operate within your browser and do <strong>not</strong> send
+                data to Gemini or Groq:</p>
               <ul class="list-none m-0 mb-4 mt-1.5 p-0">
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
@@ -1999,10 +2100,19 @@
                   removes or hides
                   selected elements from the page view locally.
                 </li>
+                <li
+                  class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
+                  <strong class="text-ink-soft font-semibold">Block Website and Block Element</strong> —
+                  blocks a website by URL or hides a selected element in your browser.
+                </li>
+                <li
+                  class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
+                  <strong class="text-ink-soft font-semibold">Image Editor</strong> — edits images in
+                  your browser with drawing, text, shapes, color selection, erase, undo, and redo tools.
+                </li>
               </ul>
               <p>These tools work by directly manipulating or reading the webpage's DOM inside your
-                browser tab. No
-                network request is made when you use these local tools.</p>
+                browser tab or by editing images locally. They do not send data to Gemini or Groq.</p>
             </div>
           </section>
 
@@ -2108,7 +2218,7 @@
               <ul class="list-none m-0 mb-4 mt-1.5 p-0">
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
-                  <strong class="text-ink-soft font-semibold">API key:</strong> Stored locally in your
+                  <strong class="text-ink-soft font-semibold">AI provider API keys:</strong> Stored locally in your
                   browser's
                   extension storage (e.g. Chrome's local storage for extensions). It stays on your
                   device and is not
@@ -2116,7 +2226,13 @@
                 </li>
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
-                  <strong class="text-ink-soft font-semibold">Webpage content used for AI
+                  <strong class="text-ink-soft font-semibold">Saved chat history and attachments:</strong>
+                  Saved locally in the Extension so chats and their images or PDFs can remain available
+                  in your browser. They are not stored on a PagePilot AI server.
+                </li>
+                <li
+                  class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
+                  <strong class="text-ink-soft font-semibold">Webpage or file content used for AI
                     features:</strong>
                   Processed temporarily to generate a response and is not permanently stored by
                   PagePilot AI.
@@ -2144,9 +2260,8 @@
                   HMAC-SHA256 hashes for as long as the share is active; never stored as plain text.
                 </li>
               </ul>
-              <p>Any handling or retention of data by Google's Gemini API once a request is sent is
-                governed by
-                Google's own privacy policy, not by PagePilot AI.</p>
+              <p>Any handling or retention of data by Gemini or Groq after a request is sent is governed
+                by the selected provider's own policies, not by PagePilot AI.</p>
             </div>
           </section>
 
@@ -2181,11 +2296,9 @@
                 </li>
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
-                  <strong class="text-ink-soft font-semibold">Google Gemini API:</strong> The only
-                  third-party service
-                  the Extension interacts with is Google's Gemini API, used solely to power the AI
-                  features you
-                  actively choose to use.
+                  <strong class="text-ink-soft font-semibold">AI providers:</strong> When you use AI
+                  features, the Extension sends relevant content to the provider you selected (Google
+                  Gemini or Groq) to generate the response.
                 </li>
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
@@ -2231,15 +2344,14 @@
             </div>
             <div
               class="text-muted [&_p]:m-0 [&_p]:mb-3.5 [&_p:last-child]:mb-0 [&_p]:text-base [&_p]:leading-[1.72] [&_strong]:text-ink-soft [&_strong]:font-semibold">
-              <p>Your Gemini API key is stored locally within your browser's extension storage rather than
+              <p>Your Gemini or Groq API key is stored locally within your browser's extension storage rather than
                 on any
                 remote server, which limits its exposure. However, no method of local storage or data
                 transmission
                 over the internet is completely secure, and PagePilot AI cannot guarantee absolute
                 security.</p>
               <p>You are responsible for keeping your device and browser secure, and for safeguarding your
-                own Gemini
-                API key, in the same way you would with any other API credential.</p>
+                own Gemini or Groq API key, in the same way you would with any other API credential.</p>
               <p>QuickShare limits exposure with short-lived signed URLs, HMAC-SHA256-hashed PINs and
                 automatic
                 deletion. Anyone who has the PIN or QR code can open a share while it is active, so give
@@ -2272,8 +2384,8 @@
               <ul class="list-none m-0 mb-4 mt-1.5 p-0">
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
-                  You can add, update, or remove your Gemini API key at any time from the Extension's
-                  settings.
+                  You can add, update, or remove your Gemini or Groq API key at any time from the
+                  Extension's settings.
                 </li>
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
@@ -2284,8 +2396,7 @@
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
                   You can stop using any AI-powered feature at any time — simply not invoking that
-                  feature means no
-                  webpage content is sent to the Gemini API.
+                  feature means no webpage or file content is sent to an AI provider.
                 </li>
                 <li
                   class="relative pl-7 mb-2.5 text-[.98rem] leading-relaxed before:content-[''] before:absolute before:left-0.5 before:top-[.62em] before:w-[9px] before:h-[9px] before:rounded before:bg-accent before:opacity-85 before:rotate-45">
@@ -2513,7 +2624,7 @@
           <details class="group transition-colors open:bg-line/[.03]">
             <summary
               class="flex min-h-14 cursor-pointer items-center justify-between gap-4 px-5 py-4 text-base font-semibold text-ink sm:px-7">
-              Where is my Gemini API key stored?
+              Where are my Gemini and Groq API keys stored?
               <svg class="chev h-4 w-4 shrink-0 text-accent transition-transform duration-300" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
@@ -2521,8 +2632,8 @@
               </svg>
             </summary>
             <p class="m-0 px-5 pb-5 text-base leading-[1.7] text-muted sm:px-7">In your browser’s extension
-              storage, on your device. It is sent only to Google’s Gemini API when you use an AI feature —
-              never to a server we operate.</p>
+              storage, on your device. An API key is used to authenticate requests to the AI provider you
+              select when you use an AI feature — never to a server we operate.</p>
           </details>
           <details class="group transition-colors open:bg-line/[.03]">
             <summary
@@ -2693,8 +2804,8 @@
           </a>
           <p class="text-muted text-[.92rem] leading-relaxed mt-3.5">A Chrome extension and a self-deleting
             file-sharing
-            tool built with transparency at its core — no selling of data, no accounts, and your Gemini key
-            always stays on your device.</p>
+            tool built with transparency at its core — no selling of data, no accounts, and your AI provider
+            keys stay in your browser storage.</p>
         </div>
         <div>
           <h4 class="m-0 mb-3.5 text-[.74rem] font-bold tracking-[.14em] uppercase text-faint">Legal</h4>
